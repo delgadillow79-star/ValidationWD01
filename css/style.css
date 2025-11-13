@@ -1,7 +1,179 @@
 *,
-*::before,
-*::after {
+::before,
+::after {
+  margin: 0;
+  padding: 0;
   box-sizing: border-box;
-  border: 0;
-  border-style: solido;
+  border-width: 0;
+  border-style: solid;
+}
+
+body {
+   
+   
+margin: 0; 
+    min-height: 100vh; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  background-color: #0A0B1A
+
+}
+
+#form {
+  margin-top: auto; 
+    margin-bottom:auto7;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  box-shadow: 0 0 10px 2px;
+  width: 100%;
+background-color: #1D3557;
+box-shadow: 0 0 20px 5px rgba(29, 53, 87, 0.8); 
+}
+
+#formTitle {
+  color: #ffffffda;
+  text-align: center;
+}
+
+#formdiv {
+  display: flex;
+  flex-direction: column;
+  gap: 0rem;
+}
+
+.formInputs {
+  background-color: #ffffff51;
+  outline: none;
+  border: none;
+  border-radius: 0.5rem;
+  padding: 1rem;
+}
+
+.formInputs::placeholder {
+  color: rgba(5, 0, 0, 0.663);
+}
+
+.information {
+  margin: 0;
+  color: rgba(254, 254, 254, 0.663);
+  display: none;
+}
+
+#phoneContainer {
+  margin: 0;
+  display: flex;
+  gap: 1rem;
+}
+
+#phone {
+  width: 100%;
+}
+
+#phonecode {
+  margin: 0;
+  border-radius: 0.5rem;
+  padding: 1rem;
+  background-color: #ffffff36;
+  color: rgba(5, 0, 0, 0.663);
+}
+
+select {
+  height: 40px;
+  border-radius: 10px;
+  background-color: #ffffff4f;
+  color: #000000;
+  outline: none;
+  border: none;
+}
+
+.correct {
+  outline: 2px solid #0aeb64ec;
+}
+.incorrect {
+  outline: 2px solid #ef4444;
+}
+
+.show-info {
+  display: block;
+}
+
+#form-btn {
+
+  
+  width: 100%;
+ background: linear-gradient(to right, #6A057F, #4A148C);
+border: none;
+border-radius: 0.5rem;
+  padding: 1rem;
+ color: #f1faee;
+ font-weight: bold;
+ cursor: pointer;
+ transition: all 0.9s ease; 
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4); 
+
+}
+
+footer {
+
+    width: 100%;
+
+  
+
+    margin-top: auto; 
+
+    padding: 20px 0 50px 0; 
+
+    
+
+    
+
+
+    color: #f0f0f0; /* Texto claro */
+
+    text-align: center;
+
+    font-size: 12px;
+
+}
+
+
+
+footer a {
+
+    color: #926aad; 
+
+    text-decoration: none;
+
+    font-weight: bold;
+
+}
+
+
+
+footer a:hover {
+
+    text-decoration: underline;
+
+}
+
+
+
+@media (min-width: 640px) {
+
+  #form {
+
+    width: 60%;
+
+  }
+
+}
+
+@media (min-width: 640px) {
+  #form {
+    width: 60%;
+  }
 }
